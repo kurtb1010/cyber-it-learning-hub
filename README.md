@@ -12,7 +12,7 @@ A responsive, browser-based study dashboard for the CompTIA A+ and Security+ cer
 The dashboard is organized around the five published objective domains for each exam. Each domain includes a scope checklist and a short original practice checkpoint. A score of at least 80% is required to pass a checkpoint and unlock the next domain. Checkpoints can be retried without limit and show explanations after submission.
 
 ## Features
-- Doctor Doom-inspired palette: charcoal, gunmetal silver, muted green, and antique gold.
+- Doctor Doom-inspired palette: charcoal, gunmetal silver, muted green, and dark neutral tones.
 - Sequential domain unlocking.
 - Three-question checkpoint for every domain.
 - Score tracking, best score per domain, attempts, study-hour log, and journal.
